@@ -5,7 +5,7 @@ Build the Alexa Interaction Model (the front-end) and point it to the back-end l
 [Image of the architecture]
 
 ## Before you Begin
-You will need an Amazon Echo, an account with [developer.amazon.com](http://developer.amazon.com/).
+You will need an account with [developer.amazon.com](http://developer.amazon.com/).
 
 Go to [developer.amazon.com](http://developer.amazon.com/) and sign in with the same email address that you’ve registered your Amazon Echo with.
 
