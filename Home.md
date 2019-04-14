@@ -75,7 +75,7 @@ Slots are defined with different types. The travelDate slot in the above example
 
 ![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill6.png?raw=true)
 
-## Test
+## Test you skill
 1. Click **Test** from top menu
 2. You might get below pop-up. Click **Allow** to be able to use your microphone. 
 
