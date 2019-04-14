@@ -74,3 +74,23 @@ Slots are defined with different types. The travelDate slot in the above example
 5. Click **Deploy**.
 
 ![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill6.png?raw=true)
+
+## Test
+1. Click **Test** from top menu
+2. You might get below pop-up. Click **Allow** to be able to use your microphone. 
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill7.png?raw=true)
+
+3. Select **Development** from dropdown on top of the page
+4. in the Alexa Simulator, you can type or hold the mic icon to talk. 
+5. Ask below sentences,
+
+* _i am going on a trip on friday_
+* _i want to visit portland_
+* _i want to travel from seattle to portland next friday_
+
+
+
+
+ 
+
+
