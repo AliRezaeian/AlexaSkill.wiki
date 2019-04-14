@@ -76,6 +76,9 @@ Slots are defined with different types. The travelDate slot in the above example
 ![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill6.png?raw=true)
 
 ## Test you skill
+
+Use the simulator provided on the Test page in the developer console. This gives you access to most Alexa Skills Kit features without a device. You can interact with Alexa using either voice or text.
+
 1. Click **Test** from top menu
 2. You might get below pop-up. Click **Allow** to be able to use your microphone. 
 
