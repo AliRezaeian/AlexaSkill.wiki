@@ -21,11 +21,11 @@ Go to [developer.amazon.com](http://developer.amazon.com/) and sign in with the 
 6. Select **Alexa-Hosted(Beta)** to host your backend code to the AWS. 
 6. Click **Create skill**.
 
-![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill1.png?raw=true)
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill1.png?raw=true)
 
 You should be landed to the Build page.
 
-![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill2.png?raw=true)
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill2.png?raw=true)
 
 ## Add Intents, Slots, and Utterances
 An intent represents an action that fulfills a user's spoken request. 
@@ -36,7 +36,7 @@ The utterances specify the words and phrases users can say to invoke your intent
 2. Enter the name of the new intent **PlanMyTrip** and click **Create custom intent**. This adds a new intent and opens its detail page, displaying the intent's sample utterances and slots.
 3. Click **Create custom intent**
 
-![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill3.png?raw=true)
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill3.png?raw=true)
 
 4. In the Intents Slots section, create below slots.
 
@@ -68,7 +68,9 @@ Slots are defined with different types. The travelDate slot in the above example
 ## Develop/Deploy Alexa's AWS Lambda code:
 
 1. Click **Code** on the top menu.
-2. Open **index.js** file
-3. Replace all code with the code here. 
-4. Click **Save**
-5. Click **Deploy**
+2. Open **index.js** file.
+3. Replace all code with the code [here](https://github.com/AliRezaeian/AlexaSkill/blob/master/index.js). 
+4. Click **Save**.
+5. Click **Deploy**.
+
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill6.png?raw=true)
