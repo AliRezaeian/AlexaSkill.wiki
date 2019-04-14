@@ -42,7 +42,7 @@ The utterances specify the words and phrases users can say to invoke your intent
 
 ![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill4.png?raw=true)
 
-5. Enter some sample utterances like:
+5. Enter below sample utterances:
  
 * _i am going on a trip on friday_
 * _i want to visit portland_
@@ -53,20 +53,22 @@ Once you have written a few utterances, note the words or phrases that represent
 6. In an utterance, highlight the word or phrase representing the slot value.
 7. In the drop-down that appears, select the slot. This will replace the original value in the utterance with the slot name in curly brackets ({ }).
 
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill5.png?raw=true)
+
 8. Click **Save Model**
 
 9. Click **Build Model**.
 
-![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill6.png?raw=true)
-
-For example, if user say: "_Alexa, ask Plan My Trip i want to travel from seattle to portland next friday._"
+By creating this intent, if user says: "_Alexa, ask Plan My Trip i want to travel from seattle to portland next friday._"
 
 The Alexa service sends the Plan My Trip service a PlanMyTrip intent with the value "Seattle" in the fromCity slot, "Portland" in the toCity slot and the date for the next upcoming Friday travelDate slot. The service can then save this information and send back text to convert to speech.
 
 Slots are defined with different types. The travelDate slot in the above example uses Amazon's built-in AMAZON.DATE type to convert words that indicate dates (such as "today" and "next friday") into a date format, while both fromCity and toCity use the built-in AMAZON.US_CITY slot.
 
-10. Click **Build** menu, You should now have a green checkmark next to the steps 1, 2, and 3.
+## Develop/Deploy Alexa's AWS Lambda code:
 
-![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill7.png?raw=true)
-
-Next [Part 2: Setting up the back end lambda function EditNew Page](https://github.com/AliRezaeian/alexa-skill-1/wiki/Part-2:---Setting-up-the-back-end-lambda-function)
+1. Click **Code** on the top menu.
+2. Open **index.js** file
+3. Replace all code with below code. 
+4. Click **Save**
+5. Click **Deploy**
