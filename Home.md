@@ -91,6 +91,9 @@ Slots are defined with different types. The travelDate slot in the above example
 
 ![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill8.png?raw=true)
 
+## Endpoint
+
+
 
 
 
