@@ -69,6 +69,6 @@ Slots are defined with different types. The travelDate slot in the above example
 
 1. Click **Code** on the top menu.
 2. Open **index.js** file
-3. Replace all code with below code. 
+3. Replace all code with the code here. 
 4. Click **Save**
 5. Click **Deploy**
