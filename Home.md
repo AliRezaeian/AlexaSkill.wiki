@@ -17,7 +17,7 @@ Go to [developer.amazon.com](http://developer.amazon.com/) and sign in with the 
 4. Enter the **Skill name** "MyTravelSkill".
    * **Skill name**: This is the name customers will see when you publish the skill. You can edit this name later on the Distribution page.
    * **Default language**: You can add additional languages to the skill later.
-5. Click the **Custom** model.
+5. Click the **Custom** model. [Click here](https://github.com/AliRezaeian/AlexaSkill/wiki/Interaction-Models) for more details about different models.
 6. Select **Alexa-Hosted(Beta)** to host your backend code to the AWS. 
 6. Click **Create skill**.
 
