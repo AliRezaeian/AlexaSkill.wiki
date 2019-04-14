@@ -93,10 +93,15 @@ Slots are defined with different types. The travelDate slot in the above example
 
 ## Endpoint
 
+The Interaction Model is connected to a Lambda Function via Endpoints. Depending on the Intent detected, Lambda Function running on AWS executes a task (</code>) and the result is returned to the Interaction Model.
+
+The Endpoint will receive POST requests when a user interacts with your Alexa Skill. You can link your Skill with Lambda (Recommended) or you can host your endpoint using an HTTPS web service that you manage.
+
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/createskill9.png?raw=true)
+
 
 
 
 
 
  
-
