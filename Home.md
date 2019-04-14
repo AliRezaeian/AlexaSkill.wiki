@@ -2,7 +2,7 @@
 
 Build the Alexa Interaction Model (the front-end) and point it to the back-end lambda function.
 
-[Image of the architecture]
+![](https://github.com/AliRezaeian/alexaskill/blob/master/images/alexaarchitecture.png?raw=true)
 
 ## Before you Begin
 You will need an account with [developer.amazon.com](http://developer.amazon.com/).
